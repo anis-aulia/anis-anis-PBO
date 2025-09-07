@@ -1,0 +1,65 @@
+:root {
+  --purple-light: #f3e8ff;   /* Ungu muda pastel */
+  --purple-main: #a78bfa;    /* Ungu utama (lavender/soft violet) */
+  --purple-dark: #6d28d9;    /* Ungu tua */
+  --text-dark: #2d2d2d;      /* Teks gelap */
+  --white: #ffffff;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(to right, var(--white), var(--purple-light));
+  color: var(--text-dark);
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+/* Header */
+h1 {
+  text-align: center;
+  color: var(--purple-dark);
+  margin-top: 20px;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.1);
+}
+
+/* Button */
+button {
+  background: var(--purple-main);
+  color: var(--white);
+  border: none;
+  padding: 12px 24px;
+  margin: 10px;
+  border-radius: 25px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+button:hover {
+  background: var(--purple-dark);
+  transform: translateY(-2px);
+}
+
+/* Card / Box */
+.card {
+  background: var(--white);
+  border-left: 6px solid var(--purple-main);
+  border-radius: 16px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 600px;
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Paragraph */
+p {
+  text-align: justify;
+  margin: 10px 20px;
+}
